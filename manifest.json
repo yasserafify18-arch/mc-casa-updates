@@ -1,6 +1,6 @@
 {
-  "version": "1.3.9",
-  "url": "https://github.com/yasserafify18-arch/mc-casa-updates/releases/download/v1.3.9/MC-CASA-Setup.exe",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "notes": "MC CASA 1.3.9"
+  "version": "1.7.13",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.7.13.zip",
+  "sha256": "aeeffa5b58c4f84aa04eb14166feaef2a88c64566af259e2515606718ad5d7d2",
+  "notes": "نسخة 1.7.13: أول تحديث تلقائي من داخل البرنامج"
 }
