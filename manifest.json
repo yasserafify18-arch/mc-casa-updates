@@ -1,6 +1,6 @@
 {
-  "version": "1.8.2",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.8.2.zip",
-  "sha256": "9f052c8f231d81662dea4dede6b6473aea5aee71a92e451e119316c1ebb37c7a",
-  "notes": "MC CASA 1.8.2: protected build (compiled code). Your data and licence are kept."
+  "version": "1.8.3",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.8.3.zip",
+  "sha256": "fb16700baf5248192cef4e92ffabca4c1b193f6cb4e2b174f9f3582b41c96e70",
+  "notes": "MC CASA 1.8.3: new modern home screen. Your cases, users and licence are kept."
 }
