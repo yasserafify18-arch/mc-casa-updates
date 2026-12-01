@@ -1,6 +1,6 @@
 {
-  "version": "1.8.4",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.8.4.zip",
-  "sha256": "08eac868766c299e9ba94608179e31b7013398e3732bdc9e5a7e45c9b2c23017",
-  "notes": "المسارات الحركية: خطوط مسار لكل حيوان منوي على الفيديو وصورة مسارات في التقرير، وتحسين الشاشة الرئيسية"
+  "version": "1.9.0",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.0.zip",
+  "sha256": "7d2df7bbd3fb1629a41ae309dcb5ae3a57e3af93cae471f627ddc2b99567b48f",
+  "notes": "MC CASA 1.9.0: new analysis screen (options tree, info panel, toolbar), gray analysis background, SCA-style wiggly persistent tracks with short straight tails, box markers, debris filter, dark/light footage auto-detect, animated splash with sound. Saved cases and settings are untouched."
 }
