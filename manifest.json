@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.0.zip",
-  "sha256": "7d2df7bbd3fb1629a41ae309dcb5ae3a57e3af93cae471f627ddc2b99567b48f",
-  "notes": "MC CASA 1.9.0: new analysis screen (options tree, info panel, toolbar), gray analysis background, SCA-style wiggly persistent tracks with short straight tails, box markers, debris filter, dark/light footage auto-detect, animated splash with sound. Saved cases and settings are untouched."
+  "version": "1.9.1",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.1.zip",
+  "sha256": "7944906f6f0549cbdf668b7c27542986dc8ad169e012e4c8e25ab9cdedec8134",
+  "notes": "MC CASA 1.9.1: تحكمات صورة الكاميرا (ألوان/سطوع/تباين/جاما/حدة/تشبع/تعريض/توازن أبيض/قلب) مع زر الافتراضي، تقريب وتحريك صورة المعاينة، إعادة اتصال تلقائي عند انقطاع الكاميرا، معايرة بمسافات Neubauer الجاهزة مع تحذير اختلاف الدقة، خيار الشريحة العادية بدون تركيز، مسافة علوية للطباعة على ورق معنون مع خيار إخفاء البانر (افتراضي 4.5 سم)، حفظ وحذف خانات من التقرير، وفتح التحاليل المحفوظة بتاريخها وتعديلها. الحالات المحفوظة والترخيص لا يتأثران."
 }
