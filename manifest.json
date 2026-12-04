@@ -1,6 +1,6 @@
 {
-  "version": "1.9.12",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.12.zip",
-  "sha256": "0514f05e75fdcc0bb905aac10c29caf360a4cdeb3f6712e3cd93e06b8838a667",
-  "notes": "1.9.12: شكل التحليل الجديد (التتبع الملوّن) بقى هو الشكل في الوضع الفاتح كمان، من غير الدواير الحمرا والمربعات المتداخلة. لا تغيير في العد أو البيانات."
+  "version": "1.9.13",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.13.zip",
+  "sha256": "ac22de042f3beabee5b90831cfd5570f66bc69a7c9d4af7f30cd6f28cf2b2a0a",
+  "notes": "1.9.13: قايمة الألوان في لوحة الكاميرا (ملوّن، أبيض وأسود، نيجاتيف) بتطبق على المعاينة الحية وتتحفظ لكل كاميرا، ولوحة إعدادات الكاميرا بقت فاتحة. التحليل بياخد الصورة الأصلية."
 }
