@@ -1,6 +1,6 @@
 {
-  "version": "1.9.13",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.13.zip",
-  "sha256": "ac22de042f3beabee5b90831cfd5570f66bc69a7c9d4af7f30cd6f28cf2b2a0a",
-  "notes": "1.9.13: قايمة الألوان في لوحة الكاميرا (ملوّن، أبيض وأسود، نيجاتيف) بتطبق على المعاينة الحية وتتحفظ لكل كاميرا، ولوحة إعدادات الكاميرا بقت فاتحة. التحليل بياخد الصورة الأصلية."
+  "version": "1.9.14",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.14.zip",
+  "sha256": "c09deaddcff73765bb863f67f7f170e7b0e7c11149d784d6219b75c7703cbbf3",
+  "notes": "زرار إغلاق الفيديو + فتح فيديو جديد بيقفل القديم ويمسح حالته بالكامل (إصلاح المسارات والعدادات العالقة على الفيديو الجديد) + نيجاتيف للفيديو"
 }
