@@ -1,6 +1,6 @@
 {
-  "version": "1.9.10",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.10.zip",
-  "sha256": "abae5cff7843cacd82161d04cb3a8ad60e5cea51f82a5e8a3ad1cc02dbbf5cf5",
-  "notes": "شاشة دخول جديدة بتصميم فاتح: خلفية معملية، كارت دخول، إظهار/إخفاء كلمة المرور.\nرقم الإصدار في شاشة الدخول يُقرأ من البرنامج نفسه.\nباقي البرنامج كما هو."
+  "version": "1.9.11",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.11.zip",
+  "sha256": "65c421228e0cf62b0ef5d3b448e2a768d0dcb1e9f874da44863fe5b4972afa21",
+  "notes": "1.9.11: واجهة البرنامج كلها بألوان فاتحة موحّدة (الحالات، الفحوصات، التقارير، الإحصائيات، الإعدادات، كل الحوارات) بنفس ألوان الرئيسية وشاشة الدخول. لا تغيير في التحليل أو البيانات."
 }
