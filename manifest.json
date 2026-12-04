@@ -1,6 +1,6 @@
 {
-  "version": "1.9.9",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.9.zip",
-  "sha256": "e76503601e348922535deaedbf7d5404931d48c3557b7c76145f3d653ced2fa7",
-  "notes": "واجهة رئيسية جديدة بخلفية فاتحة، وشريط تنقل واحد بدون تكرار.\nتسجيل الحالة مرة واحدة: الاسم والسن والطبيب مع اختيار أكثر من تحليل.\nبعد التسجيل تفتح صفحة الحالة وتعرض التحاليل المختارة فقط.\nبدء أي تحليل لا يعيد سؤال بيانات المريض.\nإصلاحات وتحسينات في العرض."
+  "version": "1.9.10",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.10.zip",
+  "sha256": "abae5cff7843cacd82161d04cb3a8ad60e5cea51f82a5e8a3ad1cc02dbbf5cf5",
+  "notes": "شاشة دخول جديدة بتصميم فاتح: خلفية معملية، كارت دخول، إظهار/إخفاء كلمة المرور.\nرقم الإصدار في شاشة الدخول يُقرأ من البرنامج نفسه.\nباقي البرنامج كما هو."
 }
