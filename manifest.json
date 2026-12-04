@@ -1,6 +1,6 @@
 {
-  "version": "1.9.4",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.4.zip",
-  "sha256": "71d013fb964983cf6e8279aadb6f8a415228c32a1ce67d2348e70926dd38ea59",
-  "notes": "1.9.4: داكن، شكل التتبع، تفاصيل كل حيوان، دمج الأجزاء المنقسمة"
+  "version": "1.9.5",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.5.zip",
+  "sha256": "6b7f281e1d9a92a8a5688ba0f207a9faf87053773b8e982ea1755d1d04c5b8be",
+  "notes": "1.9.5: عدّاد «في الفريم ده» تحت العدد الكلي (عرض فقط، بدون تغيير في النتائج). يشمل 1.9.4."
 }
