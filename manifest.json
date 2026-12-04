@@ -1,6 +1,6 @@
 {
-  "version": "1.9.6",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.6.zip",
-  "sha256": "9ca57a89318d1ff6ab788de948fb6e5e8e422ed7b31da6e2a7bd3b1acd7f3d65",
-  "notes": "1.9.6: لوحة «إعدادات الكاميرا» (سطوع، تباين، تشبع، جاما، حدة، جاين، تعريض، توازن أبيض) محفوظة لكل كاميرا، وزر «نيجاتيف» للعرض، وسطر «معلومات الكاميرا». التحليل لا يتأثر بالنيجاتيف. يشمل 1.9.5."
+  "version": "1.9.7",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.7.zip",
+  "sha256": "777037bdbaff9e885b07918c17fbe5da72c0f4631db3a9c311739a0dc0508eb8",
+  "notes": "1.9.7: شاشة رئيسية جديدة: نموذج «حالة جديدة» سريع، بلاطات السائل المنوي والبول والبراز، عدادات حقيقية، أحدث الحالات، وزر «التحديثات» الكبير مع فحص صامت عند التشغيل. لوحة الكاميرا: الكسب (Gain) كما في اللوحة. يشمل 1.9.6."
 }
