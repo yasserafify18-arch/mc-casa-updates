@@ -1,6 +1,6 @@
 {
-  "version": "1.9.2",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.2.zip",
-  "sha256": "191b228babbf3b08c3c4c48fa8b2dac648f1de142e3f0fac4befc4fa91b76b49",
-  "notes": "تحديث 1.9.2\n• تصميم طبي أخف وأوضح.\n• التقرير: بيانات المريض ولون العينة أولاً، وملء عرض الصفحة، وإزالة الباركود الوهمي.\n• المعايرة: ملف لكل كاميرا باسمه وإعادة تسمية، وقراءة الطول بالميكرون أثناء المعايرة.\n• الكاميرا: صف واحد لمصدر الصورة (ميكروسكوب / موبايل / IP / فيديو مسجل)، ومعلومات الفيديو بعد تحميله.\n• زر تصدير فيديو التحليل ظاهر الآن."
+  "version": "1.9.3",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.3.zip",
+  "sha256": "3eb190eefd29ae279fb7cf019941eb482166ed3de7a96f4be429e7738fe39b70",
+  "notes": "1.9.3: restores the open-video and camera/phone/IP buttons on the analysis toolbar; the analysis page now fits on 768 px laptop screens; custom chamber depth; report marks are comparison only (no pass/fail); report shows calibration and chamber depth."
 }
