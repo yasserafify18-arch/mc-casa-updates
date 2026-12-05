@@ -1,6 +1,6 @@
 {
-  "version": "1.9.19",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.19.zip",
-  "sha256": "a01a3269b598da2c025a0f843d63ac3f14d7cfaca5363bbf9d9f657308dab3b8",
-  "notes": "1.9.19 — إصلاح شاشة الكاميرا وقت التحليل المباشر: الصورة بتفضل في مكانها ومش بتختفي وترجع، وحلقات صفراء بتظهر على الرؤوس المكتشفة أثناء التحليل، والنتائج بتظهر لما توقف التحليل."
+  "version": "1.9.21",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.21.zip",
+  "sha256": "d40da8488a169d3762a84a0bf66a1a04881ae0344b2b9a3c04e7b59fa7bc6e2b",
+  "notes": "1.9.21 — تحليل الكاميرا بقى زي تحليل الفيديو: نفس الشكل (حقل غامق، حلقة صغيرة وخط مسار لكل خلية) وعداد Count : N مع Analysis Complete. وتحذير لما العينة تكون مزدحمة جداً مع نصيحة التخفيف. صور التقرير بقت بنفس شكل التحليل (بدون مربعات ودواير)."
 }
