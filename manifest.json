@@ -1,6 +1,6 @@
 {
-  "version": "1.9.27",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.27.zip",
-  "sha256": "be4ab433d624511db1577fd4282ae881b407c551079e78b8aaa5363cb0ff95bd",
-  "notes": "1.9.27: العدّ بقى بعدد الخلايا في الفريم (متوسط المقطع) مش عدد المسارات — المسارات القصيرة (أقل من 0.8 ث) كانت بتضخّم العدد والنِسب، وده اللي كان بيخلي الأرقام تتقلب. وفلتر جديد بيمنع اهتزاز الخلية إنه يتحسب حركة، والتقرير بيوضح طريقة العدّ وبينبّه لو الحقل مزدحم. والكاميرا بقت تطلب 1080p MJPEG من الكاميرا نفسها فالصورة تبقى أوضح، و«الدقة الفعلية» بتظهر في «إعدادات الكاميرا». والتسجيل رجع يظهر إشعاره بعد التحليل المباشر."
+  "version": "1.9.28",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.28.zip",
+  "sha256": "ef0a1d0468637338e7bae2a4f33b02519ef4a63baad2a41ca4b0ec988477cc5f",
+  "notes": ""
 }
