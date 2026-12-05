@@ -1,6 +1,6 @@
 {
-  "version": "1.9.21",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.21.zip",
-  "sha256": "d40da8488a169d3762a84a0bf66a1a04881ae0344b2b9a3c04e7b59fa7bc6e2b",
-  "notes": "1.9.21 — تحليل الكاميرا بقى زي تحليل الفيديو: نفس الشكل (حقل غامق، حلقة صغيرة وخط مسار لكل خلية) وعداد Count : N مع Analysis Complete. وتحذير لما العينة تكون مزدحمة جداً مع نصيحة التخفيف. صور التقرير بقت بنفس شكل التحليل (بدون مربعات ودواير)."
+  "version": "1.9.22",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.22.zip",
+  "sha256": "f17af7a8672c6d2b88f0300265b4a6bf92e2c96096dfd259586d46e830068eae",
+  "notes": "1.9.22: العرض المباشر بقى بنفس شكل التحليل (حقل غامق + مسار ملوّن لكل خلية)، وتشديد الكشف ضد الحطام والنقاط اللامعة، وزرار «عرض المستبعد» لمراجعة اللي اتشال، وتسجيل تلقائي لفيديو التحليل مع رسالة بمكان الملف وزرار فتح المجلد."
 }
