@@ -1,6 +1,6 @@
 {
- "version": "1.9.42",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.42.zip",
- "sha256": "805d239f8be0e8c40e7eeac0e6a98a332640a5743e13730114dc0f45cd1ba653",
- "notes": "• إصلاح مهم: البرنامج مبقاش يلمس الكاميرا وهو بيفتح، فمش هيتقفل بسببها مهما كانت متوصلة."
+ "version": "1.9.43",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.43.zip",
+ "sha256": "0ec0f67be57bdb48bc9a1eb26c88acb71a661e954165207514e65593c3fcb207",
+ "notes": "• شاشة الكاميرا أبسط: تسجيل فيديو الحالة، فتح الفيديو، تحليل. مش أكتر.\n• التسجيل ١٠ ثواني بيحفظ لوحده، وبيوريك مكان الفيديو مع زرار «افتح المجلد»."
 }
