@@ -1,6 +1,6 @@
 {
- "version": "1.9.43",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.43.zip",
- "sha256": "0ec0f67be57bdb48bc9a1eb26c88acb71a661e954165207514e65593c3fcb207",
- "notes": "• شاشة الكاميرا أبسط: تسجيل فيديو الحالة، فتح الفيديو، تحليل. مش أكتر.\n• التسجيل ١٠ ثواني بيحفظ لوحده، وبيوريك مكان الفيديو مع زرار «افتح المجلد»."
+ "version": "1.9.44",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.44.zip",
+ "sha256": "693c09049fb6cf06eedc4e139d36b594cc4325c5214f7dfd1d966a36ca6f0d3f",
+ "notes": "• الكاميرا بقت بتشتغل لوحدها: البرنامج بيدوّر على الكاميرا من غير ما يعلّق، وبيفتح أول كاميرا حقيقية.\n• «إيقاف» بيقفل الكاميرا ويسيبها، والأجهزة مش هتظهر «مشغولة» تاني.\n• «تم» بتقفل إعدادات الكاميرا وترجّع الشاشة البسيطة.\n• لو حصل خطأ، البرنامج بيحفظ التفاصيل في crash_log.txt جوه مجلد MC-CASA."
 }
