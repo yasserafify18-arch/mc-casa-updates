@@ -1,6 +1,6 @@
 {
- "version": "1.9.56",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.56.zip",
- "sha256": "674d73df636a977cee54cc141df877a653de7c563ee2dcc4f5aa3a8e53518af0",
- "notes": "• ده الإصدار المستقر الحالي. باقي البرنامج زي ما هو."
+ "version": "1.9.63",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.63.zip",
+ "sha256": "0cbe38de70fdeea36ecd2e969f051f2beb4ccf027c9582cb9a7ae60a122c4994",
+ "notes": "• التحديث بقى لو حصلت مشكلة بيرجّع آخر نسخة سليمة، مش نسخة قديمة، ومش بيلمس ملفات البرنامج وهو شغال.\n• البرنامج مش بيفتح نسختين من نفسه.\n• زراير «الحركة» و«التركيز» بتظهر لما تفتح شاشة الكاميرا، مش مع بداية التشغيل.\n• في وجهة «التركيز» الصورة بتظهر تحت الكارت، وتقدر تفتح الفيديو وتحلّل من الكارت نفسه.\n• باقي البرنامج زي ما هو."
 }
