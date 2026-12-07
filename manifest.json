@@ -1,6 +1,6 @@
 {
- "version": "1.9.59",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.59.zip",
- "sha256": "5068e69697f6af9fdb2dcf30a50e60f7ff75cc4b14a94ac4c27ea143badc3df5",
- "notes": "• البرنامج بيرجع يفتح عادي، والمشكلة اللي منعت الإصدار اللي فات من الفتح اتصلحت.\n• صفحة الحركة فيها زرارين فوق: «الحركة» و«التركيز»، تختار منهم اللي تشوفه.\n• في وجهة «التركيز» البطاقة بقت تحت الشريط مباشرة: السطر التوضيحي، وبعده حساب التركيز والتخفيف والمربع.\n• باقي البرنامج زي ما هو."
+ "version": "1.9.56",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.56.zip",
+ "sha256": "674d73df636a977cee54cc141df877a653de7c563ee2dcc4f5aa3a8e53518af0",
+ "notes": "• ده الإصدار المستقر الحالي. باقي البرنامج زي ما هو."
 }
