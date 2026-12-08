@@ -1,6 +1,6 @@
 {
- "version": "1.9.65",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.65.zip",
- "sha256": "f3c9c3a7fe4e07ed73b1ced605c327c01893723b3070050dea727ee50f6dbeef",
- "notes": "• مربع العدّ بقى بيتقاس من الفيديو نفسه، مش من حجم الصورة على الشاشة — فلو كبّرت أو صغّرت الصورة، الرقم بيفضل زي ما هو.\n• باقي البرنامج زي ما هو."
+ "version": "1.9.67",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.67.zip",
+ "sha256": "5df10cd468c61da945e1c630a8bfd0d7c376463641b1d31d30fccfdc5bce7506",
+ "notes": "• مربع العدّ بقى بيتحفظ في الفيديو نفسه، مش على حسب حجم الشاشة — فالمساحة والتركيز ما بيتغيروش لو كبّرت أو صغّرت النافذة.\n• إعادة تحليل نفس الفيديو بتدي نفس الرقم.\n• باقي البرنامج زي ما هو."
 }
