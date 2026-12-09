@@ -1,6 +1,6 @@
 {
-  "version": "1.9.95",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.95.zip",
-  "sha256": "3e0c9987da4f4a6eb7e9bd930c007b56f87e9e254dcb87aff726cfab1b70fd6e",
-  "notes": "• الكاميرا وإعداداتها بقت جوه تبويب التسجيل. • تحسين شكل المسارات في التقرير وإضافة صف Grade D."
+  "version": "1.9.96",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.96.zip",
+  "sha256": "0e0fdfa25af0b18092faedbb2cda0e4d012176869260bbd269a14fc0425ddc21",
+  "notes": "• شاشة الكاميرا بقت أكبر بكتير في تبويب التسجيل."
 }
