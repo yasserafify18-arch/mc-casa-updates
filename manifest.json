@@ -1,6 +1,6 @@
 {
-  "version": "1.9.94",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.94.zip",
-  "sha256": "623204e6ec097e8a0bcfbea175f205a08dd26f6e45bd8ed86f7461109541fcf7",
-  "notes": "• مسارات الحيوانات المنوية بقت مرسومة في التقرير بلون كل درجة."
+  "version": "1.9.95",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.95.zip",
+  "sha256": "3e0c9987da4f4a6eb7e9bd930c007b56f87e9e254dcb87aff726cfab1b70fd6e",
+  "notes": "• الكاميرا وإعداداتها بقت جوه تبويب التسجيل. • تحسين شكل المسارات في التقرير وإضافة صف Grade D."
 }
