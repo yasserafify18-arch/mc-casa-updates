@@ -1,6 +1,6 @@
 {
-  "version": "1.9.97",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.97.zip",
-  "sha256": "99200dca2e9015211a265b18a59a94dccb827542935bdcccdf9a64ca890ff51c",
-  "notes": "• الخلايا اللي مش بتتحسب بقت بإطار رفيع مش رمادي، والميتة بتتحدد من سرعتها. • شاشة الكاميرا تظبط على أي حجم نافذة."
+  "version": "1.9.98",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.98.zip",
+  "sha256": "71b25ebf95ae8b5abb4ce18deb14ab3033c93d6a128509e75fe714400a2195da",
+  "notes": "• معالجة لون وإضاءة أوتوماتيك قبل التحليل: أي ميكروسكوب يطلع بنفس الشكل. • خلايا أكتر بتتحسب: ٢٩٢ بدل ٢٠٣. • الكاميرا لو معلّقت بتقولك السبب والحل."
 }
