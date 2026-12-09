@@ -1,6 +1,6 @@
 {
- "version": "1.9.81",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.81.zip",
- "sha256": "39f86ef2cecf3a322e7deab1ab104556a3eb5bc98c958b304a4288b3683da657",
- "notes": "• الرقم اللي في نص الدايره والرقم اللي فوق على الفيديو بقوا يعرضوا عدد الحيوانات اللي التحليل الجديد شافه، مش رقم الجزء القديم.\n• التقرير والتركيز زي ما هم، مش اتغيروا."
+ "version": "1.9.82",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.82.zip",
+ "sha256": "3c939e8736d697545c91add07bee3818a5e07a4de40897f43f0bbe9332c508e2",
+ "notes": "• النسخة دي بتقولك على الشاشة لو التحليل الجديد مشتغلش، وبتكتب السبب في ملف update_log.txt جنب البرنامج.\n• لو ظهرتلك رسالة «التحليل القديم»، ابعتلي اللي مكتوب في الملف ده."
 }
