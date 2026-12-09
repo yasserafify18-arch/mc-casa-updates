@@ -1,6 +1,6 @@
 {
-  "version": "1.9.99",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.99.zip",
-  "sha256": "0107262c89c9b53ecb035ab79d24aa1f838a7d8af2257fad832d3b51fbc71350",
-  "notes": "• التركيز: المَعامل ٥ وبيتحفظ على الجهاز. • الدوس على الخلية بيفتح الخلية اللي تحت إيدك. • البرنامج بيفتح من غير فيديو."
+  "version": "1.9.103",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.103.zip",
+  "sha256": "dc8df0429dc0d378e49f002e52ad10996040307805ef772b13ab3264a8648d4e",
+  "notes": "• التقرير فيه جدول الدرجات و VCL و VSL و VAP و LIN و WOB و STR، وصورة الفريم بالمربعات جنب رسم المسارات. • التركيز مكتوب بالحساب: العد × المَعامل. • تصدير الفيديو بالعلامات. • زرار إضاءة أوتوماتيك بيتحفظ مع الحالة."
 }
