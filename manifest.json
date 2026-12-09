@@ -1,6 +1,6 @@
 {
-  "version": "1.9.96",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.96.zip",
-  "sha256": "0e0fdfa25af0b18092faedbb2cda0e4d012176869260bbd269a14fc0425ddc21",
-  "notes": "• شاشة الكاميرا بقت أكبر بكتير في تبويب التسجيل."
+  "version": "1.9.97",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.97.zip",
+  "sha256": "99200dca2e9015211a265b18a59a94dccb827542935bdcccdf9a64ca890ff51c",
+  "notes": "• الخلايا اللي مش بتتحسب بقت بإطار رفيع مش رمادي، والميتة بتتحدد من سرعتها. • شاشة الكاميرا تظبط على أي حجم نافذة."
 }
