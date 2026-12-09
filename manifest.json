@@ -1,6 +1,6 @@
 {
- "version": "1.9.92",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.92.zip",
- "sha256": "d0046bf1e8dd86e448097bccad185470837e08d493e14faa9daef3911b6fc6f9",
- "notes": "• تصحيح تقسيم الحركة: Non-progressive بقى بسرعة الخط المستقيم VSL، و Rapid و Slow بسرعة المسار VAP."
+  "version": "1.9.93",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.93.zip",
+  "sha256": "f231c148baa72d7a4d14ab07cd69f234036a5f459075c887d0da9a436edda0be",
+  "notes": "• مسارات الحيوانات المنوية بقت مرسومة في التقرير بلون كل درجة."
 }
