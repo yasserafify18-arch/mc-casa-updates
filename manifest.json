@@ -1,6 +1,6 @@
 {
- "version": "1.9.88",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.88.zip",
- "sha256": "9bb020a68dfa3ff156f5219ac107f14e04e9cb7399be4cefca89af2010ebd0ee",
- "notes": "• المقياس بقى بياخد الرقم اللي في لوحة المعايرة (٠.٧٤)، فالألوان بقت تفرق والعدّ رجع طبيعي.\n• الشريط التاني اللي كان بيقول رقم مختلف اتشال، فبقى فيه رقم واحد بس على الشاشة.\n• الصورة بأبعادها من غير تمطيط، والمربعات على الخلايا نفسها.\n• تحت الفيديو سطر بيوضح البرنامج قرا المقياس من فين."
+ "version": "1.9.91",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.91.zip",
+ "sha256": "64b938a0e69a77bca4f4f38fa34b943112e95cad663afde114fd9f71e31602ae",
+ "notes": "• أربع درجات للحركة، كل درجة بلون ثابت في البرنامج والتقرير.\n• أرقامنا تفضل محفوظة مع الحالة والتقرير بدل أرقام البرنامج.\n• لون المربعات ثابت طول التحليل."
 }
