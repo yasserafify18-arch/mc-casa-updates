@@ -1,6 +1,6 @@
 {
- "version": "1.9.91",
- "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.91.zip",
- "sha256": "64b938a0e69a77bca4f4f38fa34b943112e95cad663afde114fd9f71e31602ae",
- "notes": "• أربع درجات للحركة، كل درجة بلون ثابت في البرنامج والتقرير.\n• أرقامنا تفضل محفوظة مع الحالة والتقرير بدل أرقام البرنامج.\n• لون المربعات ثابت طول التحليل."
+ "version": "1.9.92",
+ "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.92.zip",
+ "sha256": "d0046bf1e8dd86e448097bccad185470837e08d493e14faa9daef3911b6fc6f9",
+ "notes": "• تصحيح تقسيم الحركة: Non-progressive بقى بسرعة الخط المستقيم VSL، و Rapid و Slow بسرعة المسار VAP."
 }
