@@ -1,6 +1,6 @@
 {
-  "version": "1.9.109",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.109.zip",
-  "sha256": "f3408e7ea95b5033d055108707da796ad1a6812a70375cdd60b2da51b3e0396f",
-  "notes": "الكاميرا ما بتفتحش لوحدها لما البرنامج يفتح — بتفتح بس من خطوة الحيوية أو المورفولوجي، وبتقفل لما تسيب الخطوة."
+  "version": "1.9.110",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.110.zip",
+  "sha256": "1a0b0d1b03968e2f3a5c3e7816d9303763c26f8c3f01ec3000d8b7d8b07a8956",
+  "notes": "الكاميرا والمعاينة اتنقلوا لتبويب التسجيل: تحت الفيديوهين هتلاقي المصدر (كاميرا / موبايل / رابط IP) وزرار معاينة، والمعاينة الحية بتظهر في الشاشة الكبيرة على اليمين. وتبويب الحركة والتركيز مابقاش فيه مصدر خالص."
 }
