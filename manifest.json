@@ -1,6 +1,6 @@
 {
-  "version": "1.9.110",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.110.zip",
-  "sha256": "1a0b0d1b03968e2f3a5c3e7816d9303763c26f8c3f01ec3000d8b7d8b07a8956",
-  "notes": "الكاميرا والمعاينة اتنقلوا لتبويب التسجيل: تحت الفيديوهين هتلاقي المصدر (كاميرا / موبايل / رابط IP) وزرار معاينة، والمعاينة الحية بتظهر في الشاشة الكبيرة على اليمين. وتبويب الحركة والتركيز مابقاش فيه مصدر خالص."
+  "version": "1.9.111",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.111.zip",
+  "sha256": "43a22f123802d7c978a9ee68b3868cde17da793aeeb4f84627cc7dd397df96e9",
+  "notes": "الكاميرا وموبايل ورابط IP في تبويب التسجيل بقوا بيفتحوا المعاينة على طول، من غير ما ينقلوك لتبويب الحركة والتركيز. وزرار معاينة بيفتح ويقفل، والقفل بيرجّع الكاميرا."
 }
