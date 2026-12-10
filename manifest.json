@@ -1,6 +1,6 @@
 {
-  "version": "1.9.113",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.113.zip",
-  "sha256": "2f9c9e44f6f636e23655004094e9b9c41eb3241188255db7d2533f5122e91b6b",
-  "notes": "الكاميرا بقت تدور لوحدها أول ما تضغط عليها وتفتح على طول، ومش بتوقف البرنامج. ولو مش موصولة بيقولك مش موجودة."
+  "version": "1.9.114",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.114.zip",
+  "sha256": "b65b6192d0c0ab80eceecf4862d082d8af8d49c5b388d87d560092ed1880bd1c",
+  "notes": "الكاميرا في الحيوية والمورفولوجي بقت تدور لوحدها وتفتح على طول، ومش بتفصل بعد ما تفتح. والكاميرا في التسجيل كمان بتدور أول ما تضغط عليها."
 }
