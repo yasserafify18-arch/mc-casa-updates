@@ -1,6 +1,6 @@
 {
-  "version": "1.9.111",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.111.zip",
-  "sha256": "43a22f123802d7c978a9ee68b3868cde17da793aeeb4f84627cc7dd397df96e9",
-  "notes": "الكاميرا وموبايل ورابط IP في تبويب التسجيل بقوا بيفتحوا المعاينة على طول، من غير ما ينقلوك لتبويب الحركة والتركيز. وزرار معاينة بيفتح ويقفل، والقفل بيرجّع الكاميرا."
+  "version": "1.9.112",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.112.zip",
+  "sha256": "eaae0ad0c7297694d17d8274758468ea4681054183002a6b55b915fda77cbaff",
+  "notes": "المحاكي الوهمي اتشال خالص، والكاميرا لو مش موصولة البرنامج يقولك مش موجودة بدل ما يعلّق. ولما تبدأ التسجيل بيفتحلك نافذة تختار الفيديو يتحفظ فين. وزرار الإضاءة الأوتوماتيك اتشال من الشاشة لأنه كان بيهنج البرنامج."
 }
