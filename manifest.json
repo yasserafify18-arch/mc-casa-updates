@@ -1,6 +1,6 @@
 {
-  "version": "1.9.114",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.114.zip",
-  "sha256": "b65b6192d0c0ab80eceecf4862d082d8af8d49c5b388d87d560092ed1880bd1c",
-  "notes": "الكاميرا في الحيوية والمورفولوجي بقت تدور لوحدها وتفتح على طول، ومش بتفصل بعد ما تفتح. والكاميرا في التسجيل كمان بتدور أول ما تضغط عليها."
+  "version": "1.9.118",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.118.zip",
+  "sha256": "dbb72c17d05071e3c1a6d3a21c90e0501e645e882ab3e15e1204ae3f7b4fa309",
+  "notes": "قائمة الكاميرات بقت تجيب الكاميرات المتوصلة وتختار انت منها، وإصلاح لون الصورة، وفيديو الحيوية في تاب التسجيل، والحيوية بقت فيديو بس."
 }
