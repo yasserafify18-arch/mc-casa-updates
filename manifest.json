@@ -1,6 +1,6 @@
 {
-  "version": "1.9.107",
-  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.107.zip",
-  "sha256": "8447440770b7ac595711f636e0c42d22bb3f97d33f2636394bddeea9c928d110",
-  "notes": "• زرار التقاط الحقل بقى بياخد الفريم من الفيديو أو الصورة لو الكاميرا مش متوصلة. • أسهم الفيلدات بتشتغل وبتوريك انت في فيلد كام من كام."
+  "version": "1.9.108",
+  "url": "https://raw.githubusercontent.com/yasserafify18-arch/mc-casa-updates/main/releases/mc_casa_1.9.108.zip",
+  "sha256": "7856f7713d6b35aa1c2890885bfb386499847e62d108abdb2e8e58bfbe41e185",
+  "notes": "• مقاس واحد لكل الخلايا في الفيلد على أد راس الحيوان المنوي. • المقاس بيتظبط مع المكبّر ومع حجم الشاشة."
 }
